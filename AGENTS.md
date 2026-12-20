@@ -5,11 +5,12 @@
 the standard — this file carries only the local wiring and the calls this repo
 made for itself. Do not restate bible rules below; if you need one, link it.
 
-## Deviations from the bible
+## Deviations
 
-**None.** Record a new entry here for each place the code and the doctrine disagree,
-with its reasoning — a deviation is a human call, recorded and not auto-fixed, because
-the bible may itself be wrong.
+**None.** Deliberate doctrine deviations from the Dart/Flutter Bible live in this repo's own
+[`DEVIATIONS.md`](DEVIATIONS.md), created with the first one — never kept as an empty stub
+(bible §1.3). An entry is a *stated and accepted* exception recorded with its reasoning (the
+bible may itself be wrong); a divergence we can fix is a queue item, never an entry there.
 
 ## One package, on purpose
 
